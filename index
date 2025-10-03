@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .form-input {
+            --tw-ring-color: theme(colors.primary / 0.5);
+            --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+            --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+        }
+        .form-input:focus {
+            box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex flex-col lg:flex-row items-center justify-center min-h-screen p-4 gap-8">
+<div class="w-full max-w-md p-8 space-y-6 bg-white rounded-xl shadow-lg">
+<div class="flex justify-center">
+<div class="w-24 h-24 rounded-full bg-background-light flex items-center justify-center">
+<svg class="w-12 h-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+</div>
+<h2 class="text-2xl font-bold text-center text-gray-900">Welcome Back</h2>
+<form class="space-y-4">
+<div>
+<label class="sr-only" for="email-light">Email or Username</label>
+<input autocomplete="email" class="form-input w-full px-4 py-3 rounded-lg bg-background-light text-gray-900 border-gray-300 focus:border-primary focus:ring-primary" id="email-light" name="email" placeholder="Email or Username" required="" type="email"/>
+</div>
+<div class="relative">
+<label class="sr-only" for="password-light">Password</label>
+<input autocomplete="current-password" class="form-input w-full px-4 py-3 rounded-lg bg-background-light text-gray-900 border-gray-300 focus:border-primary focus:ring-primary" id="password-light" name="password" placeholder="Password" required="" type="password"/>
+<a class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm font-medium text-primary hover:underline" href="#">
+                        Forgot?
+                    </a>
+</div>
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-base font-bold text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-transform transform hover:scale-105" type="submit">
+                        Login
+                    </button>
+</div>
+</form>
+<p class="text-center text-sm text-gray-600">
+                Don't have an account? <a class="font-medium text-primary hover:underline" href="#">Sign up</a>
+</p>
+</div>
+<div class="w-full max-w-md p-8 space-y-6 bg-background-dark rounded-xl shadow-lg">
+<div class="flex justify-center">
+<div class="w-24 h-24 rounded-full bg-gray-800 flex items-center justify-center">
+<svg class="w-12 h-12 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+</div>
+<h2 class="text-2xl font-bold text-center text-white">Welcome Back</h2>
+<form class="space-y-4">
+<div>
+<label class="sr-only" for="email-dark">Email or Username</label>
+<input autocomplete="email" class="form-input w-full px-4 py-3 rounded-lg bg-gray-800 text-white border-gray-700 focus:border-primary focus:ring-primary placeholder-gray-400" id="email-dark" name="email" placeholder="Email or Username" required="" type="email"/>
+</div>
+<div class="relative">
+<label class="sr-only" for="password-dark">Password</label>
+<input autocomplete="current-password" class="form-input w-full px-4 py-3 rounded-lg bg-gray-800 text-white border-gray-700 focus:border-primary focus:ring-primary placeholder-gray-400" id="password-dark" name="password" placeholder="Password" required="" type="password"/>
+<a class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm font-medium text-primary hover:underline" href="#">
+                        Forgot?
+                    </a>
+</div>
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-base font-bold text-white bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-transform transform hover:scale-105" type="submit">
+                        Login
+                    </button>
+</div>
+</form>
+<p class="text-center text-sm text-gray-400">
+                Don't have an account? <a class="font-medium text-primary hover:underline" href="#">Sign up</a>
+</p>
+</div>
+</div>
+
+</body></html>
